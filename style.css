@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; line-height: 1.6; color: #222; background: #fff; }
+header { background: #1a1a1a; color: #fff; padding: 16px 24px; }
+header a { color: #fff; text-decoration: none; margin-right: 16px; }
+header a:hover { color: #e8b4b8; }
+nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+main { max-width: 900px; margin: 0 auto; padding: 32px 24px; }
+h1 { font-size: 28px; margin-bottom: 16px; color: #1a1a1a; }
+h2 { font-size: 22px; margin: 24px 0 12px; color: #1a1a1a; }
+p { margin-bottom: 12px; }
+ul { margin: 0 0 16px 20px; }
+li { margin-bottom: 6px; }
+.btn { display: inline-block; background: #c48b8f; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 4px; margin: 8px 8px 8px 0; }
+.btn:hover { background: #a86f73; }
+footer { background: #f4f4f4; padding: 24px; text-align: center; color: #666; margin-top: 40px; }
+form { display: flex; flex-direction: column; gap: 8px; max-width: 400px; }
+input, textarea { padding: 8px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; }
+button { background: #c48b8f; color: #fff; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; }
+button:hover { background: #a86f73; }
+.error-404 { text-align: center; padding: 40px 0; }
+.error-404 h1 { font-size: 64px; color: #c48b8f; }
