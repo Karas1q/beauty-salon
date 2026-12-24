@@ -1,4 +1,4 @@
-# robots.txt для сайта beauty-salon.by
+# robots.txt для сайта beauty-salons-lovat.vercel.app
 
 User-agent: Yandex
 Disallow: /admin/
@@ -18,8 +18,7 @@ Allow: /style.css
 Allow: *.css
 Allow: *.js
 Allow: /images/
-Sitemap: https://beauty-salon.by/sitemap.xml
-Host: beauty-salon.by
+Sitemap: https://beauty-salons-lovat.vercel.app/sitemap.xml
 
 User-agent: Googlebot
 Disallow: /admin/
@@ -39,8 +38,7 @@ Allow: /style.css
 Allow: *.css
 Allow: *.js
 Allow: /images/
-Sitemap: https://beauty-salon.by/sitemap.xml
-Host: beauty-salon.by
+Sitemap: https://beauty-salons-lovat.vercel.app/sitemap.xml
 
 User-agent: *
 Disallow: /admin/
@@ -60,5 +58,4 @@ Allow: /style.css
 Allow: *.css
 Allow: *.js
 Allow: /images/
-Sitemap: https://beauty-salon.by/sitemap.xml
-Host: beauty-salon.by
+Sitemap: https://beauty-salons-lovat.vercel.app/sitemap.xml
