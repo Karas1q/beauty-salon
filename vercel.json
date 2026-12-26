@@ -1,5 +1,4 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false,
-  "errorDocument": "404.html"
+  "trailingSlash": false
 }
