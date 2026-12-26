@@ -6,6 +6,31 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://beauty-salons-lovat.vercel.app/uslugi/manikyur.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://beauty-salons-lovat.vercel.app/uslugi/parikmaherskie.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://beauty-salons-lovat.vercel.app/uslugi/brovi-resnicy.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://beauty-salons-lovat.vercel.app/uslugi/epilyaciya.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://beauty-salons-lovat.vercel.app/uslugi/kosmetologiya.html</loc>
+    <lastmod>2026-01-01</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://beauty-salons-lovat.vercel.app/kontakty.html</loc>
     <lastmod>2026-01-01</lastmod>
     <priority>0.8</priority>
